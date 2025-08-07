@@ -1,0 +1,16 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #ffbdf4;
+    text-align: center;
+    margin-top: 50px;
+    color: aliceblue;
+    }
+    .parOuImpar {
+    font-size: 50px;
+    padding: 20px;
+    color: #ffffff;
+    background-color: #b34485;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
